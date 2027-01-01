@@ -1,6 +1,6 @@
 # Nocturne — Ink Studio
 
-An independent cinematic tattoo-studio concept featuring interactive fluid ink, monochrome theme switching, layered parallax, a spatial photo gallery, and an interactive 3D forearm placement study.
+An independent cinematic tattoo-studio concept featuring interactive fluid ink, a refined light-only monochrome canvas, layered parallax, a spatial photo gallery, and an interactive 3D forearm placement study.
 
 The consultation and studio-dashboard flows are **local-only demonstrations**. No requests are transmitted, no real appointments are booked, and no real studio is represented by this concept.
 

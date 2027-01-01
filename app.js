@@ -38,6 +38,3 @@ $('#upload-form').addEventListener('submit',async e=>{e.preventDefault();const f
 window.nocturneArtwork=()=>state.art.map(a=>({...a}));window.nocturneOpenPiece=id=>{const a=state.art.find(x=>x.id===id);if(a)openPiece(a)};renderGallery();renderAdmin();changeStep(1);
 if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.body.classList.add('motion');const io=new IntersectionObserver(items=>items.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');io.unobserve(x.target)}}),{threshold:.12});$$('.reveal').forEach(e=>io.observe(e));}
 
-const themeButton=$('#theme-toggle');
-function setTheme(next){document.documentElement.dataset.theme=next;themeButton.setAttribute('aria-pressed',String(next==='light'));themeButton.setAttribute('aria-label',next==='light'?'Switch to dark theme':'Switch to light theme');themeButton.querySelector('span').textContent=next==='light'?'Dark':'Light';try{localStorage.setItem('nocturne-theme',next)}catch{}window.dispatchEvent(new Event('nocturne-theme-change'))}
-themeButton.addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='light'?'dark':'light'));setTheme(document.documentElement.dataset.theme==='light'?'light':'dark');

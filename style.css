@@ -174,3 +174,10 @@ html[data-theme=light] .ink-statement .paper-caption{color:#555}
 /* Separate compositor layer, no expensive page-wide blending/readback. */
 body>canvas#ink-hero,html[data-theme=light] body>canvas#ink-hero{mix-blend-mode:normal;contain:strict;transform:translateZ(0);will-change:transform}
 @media(max-width:650px){.art-photo .depth-photo{will-change:auto}.theme-toggle{backdrop-filter:none!important}.immersive-actions button{backdrop-filter:none!important}.hero h1{text-shadow:0 2px 14px var(--bg)}}
+
+/* Light-only editorial canvas; reclaim navigation space on every screen. */
+html{color-scheme:light}
+.nav nav{padding-right:0}
+.nav nav a:nth-child(2){display:inline}
+html[data-theme=light] input[type=date]{color-scheme:light}
+@media(max-width:580px){.nav{gap:8px}.nav nav{gap:10px}.nav-book{padding:7px 9px}}
